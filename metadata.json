@@ -1,0 +1,6 @@
+{
+  "name": "Lume Drift",
+  "description": "A calm, bold, pastel-minimalist futuristic endless runner game crafted in a single HTML file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
